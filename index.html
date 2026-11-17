@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  ============================================================
+  HOW TO EDIT THIS SITE
+  ------------------------------------------------------------
+  1. Contact details, address, Albo number, P.IVA, links:
+     edit the CONFIG object at the top of the <script> at the
+     bottom of this file. They are filled in everywhere automatically.
+  2. Italian copy: edit directly in the HTML below.
+  3. English copy: edit the EN object in the same <script>
+     (keys match the data-i18n="..." attributes in the HTML).
+  4. Photos: every element with class="ph" is a placeholder.
+     Replace it with <img src="..." alt="..."> (keep the same classes
+     on the wrapper so the shape and size stay the same).
+  Everything marked as stock text (bio, prices, testimonials, hours,
+  address, phone) is PLACEHOLDER and must be replaced with real info.
+  ============================================================
+-->
+<title>Giorgia Ricciato · Biologa Nutrizionista a Roma</title>
+<meta name="description" content="Dott.ssa Giorgia Ricciato, biologa nutrizionista a Roma (Prati) e online. Percorsi alimentari su misura, senza diete rigide: dimagrimento, sport, equilibrio ormonale, gravidanza.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Giorgia Ricciato · Biologa Nutrizionista a Roma">
+<meta property="og:description" content="Nutrizione su misura, senza rinunce. In studio a Roma e online.">
+<meta property="og:image" content="og-image.jpg">
+<meta property="og:locale" content="it_IT">
+<meta name="theme-color" content="#F7F2EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%234E5C3A'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='17' font-style='italic' text-anchor='middle' fill='%23FCFAF6'%3EG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#F7F2EA;
+  --surface:#FCFAF6;
+  --sand:#EEE6D8;
+  --line:#DDD3C2;
+  --ink:#24231E;
+  --muted:#5C584E;
+  --accent:#4E5C3A;
+  --accent-dark:#3E4A2E;
+  --accent-soft:#E4E7D7;
+  --on-accent:#FCFAF6;
+  --ph1:#E9DFCE;
+  --ph2:#D5C6AD;
+  --serif:'Fraunces', Georgia, 'Times New Roman', serif;
+  --sans:'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius:22px;
+  --header-h:72px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:340;line-height:1.08;letter-spacing:-.015em;margin:0;font-variation-settings:"SOFT" 50}
+h2 em,h1 em{font-style:italic;color:var(--accent);font-weight:300}
+p{margin:0 0 1em}
+.container{width:min(1160px, calc(100% - 32px));margin-inline:auto}
+@media (min-width:720px){.container{width:min(1160px, calc(100% - 72px))}}
+section{padding:clamp(84px,11vw,144px) 0;scroll-margin-top:var(--header-h)}
+.kicker{display:inline-flex;align-items:center;gap:12px;font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+h2{font-size:clamp(34px,5vw,58px);margin-top:20px}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--muted);max-width:54ch}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .25s,color .25s,border-color .25s,transform .25s}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{background:var(--accent-dark)}
+.btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-ghost:hover{background:var(--ink);color:var(--bg)}
+.btn svg{width:18px;height:18px;flex:none}
+.link-arrow{font-weight:600;font-size:15px;color:var(--accent);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.link-arrow span:last-child{transition:transform .25s}
+.link-arrow:hover span:last-child{transform:translateX(4px)}
+
+/* Photo placeholders */
+.ph{position:relative;overflow:hidden;background:
+  radial-gradient(90% 70% at 25% 18%, rgba(255,255,255,.45) 0%, transparent 60%),
+  radial-gradient(80% 60% at 85% 90%, rgba(150,120,80,.18) 0%, transparent 60%),
+  linear-gradient(160deg,var(--ph1),var(--ph2))}
+.ph .ph-label{position:absolute;left:16px;bottom:16px;right:16px;width:max-content;max-width:calc(100% - 32px);font:600 10.5px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:#6B604D;background:rgba(252,250,246,.78);padding:7px 12px;border-radius:999px;backdrop-filter:blur(4px)}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;height:var(--header-h);transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+.header.scrolled{background:rgba(247,242,234,.86);backdrop-filter:saturate(140%) blur(14px);-webkit-backdrop-filter:saturate(140%) blur(14px);border-bottom-color:var(--line)}
+.header .container{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.1}
+.brand strong{font:400 21px/1.1 var(--serif);letter-spacing:-.01em}
+.brand small{font:600 10px/1.6 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:30px}
+.nav a{text-decoration:none;font-size:14.5px;font-weight:500;position:relative;padding:4px 0}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.lang{background:none;border:1px solid var(--line);border-radius:999px;padding:8px 12px;font:600 12px/1 var(--sans);letter-spacing:.08em;color:var(--ink);cursor:pointer}
+.lang:hover{border-color:var(--ink)}
+.header-cta{padding:11px 20px;font-size:14px;opacity:0;transform:translateY(-6px);pointer-events:none;transition:opacity .3s,transform .3s,background .25s}
+.header.show-cta .header-cta{opacity:1;transform:none;pointer-events:auto}
+.menu-btn{display:none;background:none;border:0;width:44px;height:44px;padding:10px;cursor:pointer;color:var(--ink)}
+.menu-btn span{display:block;height:1.5px;background:currentColor;margin:5px 0;transition:transform .3s,opacity .3s}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+@media (max-width:980px){
+  .menu-btn{display:block}
+  .nav{position:fixed;inset:var(--header-h) 0 auto 0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px 28px;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:0}
+  .nav a{display:block;padding:16px 4px;font:400 24px/1.2 var(--serif);border-bottom:1px solid var(--line)}
+  .nav a::after{display:none}
+  .header-actions{gap:6px}
+  .header-cta{padding:10px 14px;font-size:13px}
+}
+@media (max-width:380px){.brand small{display:none}}
+
+/* Hero */
+.hero{padding:clamp(28px,5vw,64px) 0 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,6vw,88px);align-items:center}
+.hero-name{font:600 12.5px/1.5 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
+.hero-name b{color:var(--ink);font-weight:600}
+.hero h1{font-size:clamp(46px,7.4vw,96px);font-weight:300}
+.hero-sub{font-size:clamp(17px,1.6vw,20px);color:var(--muted);max-width:44ch;margin:30px 0 40px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-media{position:relative}
+.hero-media .ph{aspect-ratio:4/5;border-radius:999px 999px 28px 28px}
+.branch{position:absolute;width:150px;top:-28px;left:-56px;color:var(--accent);transform:rotate(-8deg)}
+.strip{margin-top:clamp(64px,8vw,104px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.strip ul{list-style:none;margin:0;padding:22px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:14.5px;font-weight:500;color:var(--muted)}
+.strip li{display:flex;align-items:center;gap:12px}
+.strip li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent)}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{max-width:420px;width:100%;margin-inline:auto}
+  .branch{left:auto;right:-8px;top:-34px;width:120px}
+  .strip ul{flex-direction:column}
+}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(48px,7vw,104px);align-items:start}
+.about-media{position:relative;padding-bottom:64px}
+.about-media .ph-main{aspect-ratio:4/5;border-radius:var(--radius)}
+.about-media .ph-small{position:absolute;width:46%;aspect-ratio:1;right:-28px;bottom:0;border-radius:var(--radius);border:8px solid var(--bg)}
+.about-text h2{margin-bottom:28px}
+.about-text p{color:var(--muted)}
+.creds{margin:36px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.creds li{padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;font-size:15.5px}
+.creds li span:first-child{color:var(--accent);font-family:var(--serif);font-style:italic;min-width:28px}
+.albo{margin-top:22px;font-size:14px;color:var(--muted)}
+.signature{font:italic 300 40px/1 var(--serif);color:var(--accent);margin-top:28px}
+@media (max-width:860px){
+  .about-grid{grid-template-columns:1fr}
+  .about-media{max-width:460px}
+  .about-media .ph-small{right:0}
+}
+
+/* Approach */
+.approach{background:var(--surface)}
+.section-head{display:grid;grid-template-columns:1fr 1fr;gap:40px 80px;align-items:end;margin-bottom:clamp(48px,6vw,72px)}
+.section-head .lead{margin:0}
+.cards-4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.principle{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:34px 28px}
+.icon{width:54px;height:54px;border-radius:50%;background:var(--accent-soft);display:grid;place-items:center;color:var(--accent);margin-bottom:28px}
+.icon svg{width:24px;height:24px}
+.principle h3{font-size:25px;margin-bottom:12px}
+.principle p{color:var(--muted);font-size:15.5px;margin:0}
+@media (max-width:1020px){.cards-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){.section-head{grid-template-columns:1fr}}
+@media (max-width:560px){.cards-4{grid-template-columns:1fr}}
+
+/* Services */
+.services-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.service{border:1px solid var(--line);border-radius:26px;padding:clamp(28px,3.5vw,42px);display:flex;flex-direction:column;background:var(--surface)}
+.service.featured{background:var(--accent-soft);border-color:transparent}
+.service-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
+.service h3{font-size:clamp(26px,2.6vw,32px)}
+.pill{flex:none;font:600 12px/1 var(--sans);letter-spacing:.06em;padding:8px 12px;border-radius:999px;border:1px solid var(--line);color:var(--muted);background:var(--bg)}
+.service ul{list-style:none;margin:0 0 30px;padding:0}
+.service li{position:relative;padding:8px 0 8px 28px;color:var(--muted);font-size:15.5px}
+.service li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:7px;border-radius:12px 0 12px 0;background:var(--accent);opacity:.8}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 30px;padding:0;list-style:none}
+.chips li{padding:9px 14px;border-radius:999px;background:var(--surface);font-size:14px;color:var(--ink)}
+.chips li::before{display:none}
+.service-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding-top:22px;border-top:1px solid var(--line)}
+.featured .service-bottom{border-top-color:rgba(78,92,58,.2)}
+.price{font:300 30px/1 var(--serif)}
+.price small{font:500 13px/1 var(--sans);color:var(--muted);margin-right:6px}
+.services-note{margin-top:28px;font-size:14px;color:var(--muted)}
+@media (max-width:760px){.services-grid{grid-template-columns:1fr}}
+
+/* How it works */
+.how{background:var(--accent);color:var(--on-accent)}
+.how .kicker{color:#CBD2B4}
+.how h2 em{color:#D7DCC4}
+.how .lead{color:rgba(252,250,246,.78)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:step}
+.steps li{border-top:1px solid rgba(252,250,246,.28);padding-top:28px;counter-increment:step}
+.steps li::before{content:"0" counter(step);display:block;font:italic 300 54px/1 var(--serif);color:#CBD2B4;margin-bottom:22px}
+.steps h3{font-size:25px;margin-bottom:12px}
+.steps p{color:rgba(252,250,246,.78);font-size:15.5px;margin:0}
+@media (max-width:1020px){.steps{grid-template-columns:repeat(2,1fr);gap:40px 28px}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* Testimonials */
+.testimonials{background:var(--sand)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.t-card{margin:0;background:var(--surface);border-radius:var(--radius);padding:34px 30px;display:flex;flex-direction:column}
+.t-card .mark{font:italic 300 64px/0.6 var(--serif);color:var(--accent);height:28px}
+.t-card blockquote{margin:0 0 28px;font:300 20px/1.5 var(--serif);font-style:italic}
+.t-card figcaption{margin-top:auto;font-size:14px;font-weight:600}
+.t-card figcaption span{display:block;font-weight:400;color:var(--muted)}
+.sample{display:inline-block;margin-top:24px;font:600 11px/1.4 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:#7A5A3A;background:#F3E3CF;padding:7px 12px;border-radius:999px}
+@media (max-width:900px){.t-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,7vw,104px);align-items:start}
+.faq-aside p{color:var(--muted);margin-top:24px}
+.faq-list details{border-bottom:1px solid var(--line)}
+.faq-list details:first-child{border-top:1px solid var(--line)}
+.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font:340 clamp(19px,2vw,23px)/1.3 var(--serif)}
+.faq-list summary::-webkit-details-marker{display:none}
+.faq-list summary::after{content:"";flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:
+  linear-gradient(var(--ink),var(--ink)) center/11px 1.5px no-repeat,
+  linear-gradient(var(--ink),var(--ink)) center/1.5px 11px no-repeat;transition:transform .3s,background-color .3s}
+.faq-list details[open] summary::after{transform:rotate(45deg);background-color:var(--accent-soft)}
+.faq-list .answer{padding:0 54px 26px 0;color:var(--muted)}
+.faq-list .answer p{margin:0}
+@media (max-width:860px){.faq-grid{grid-template-columns:1fr}.faq-list .answer{padding-right:0}}
+
+/* Contact */
+.contact{background:var(--surface)}
+.contact-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,6vw,88px);align-items:start}
+.contact .lead{margin:24px 0 40px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+label,.legend{font-size:13px;font-weight:600;letter-spacing:.02em}
+input,select,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px 16px;width:100%;transition:border-color .2s,box-shadow .2s}
+textarea{min-height:130px;resize:vertical}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 22px) 52%,calc(100% - 16px) 52%;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(78,92,58,.14)}
+fieldset{border:0;margin:0;padding:0;grid-column:1/-1}
+.seg{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.seg label{position:relative}
+.seg input{position:absolute;opacity:0;width:1px;height:1px}
+.seg span{display:inline-block;padding:12px 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-weight:500;font-size:15px;cursor:pointer;transition:all .2s}
+.seg input:checked + span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.seg input:focus-visible + span{outline:2px solid var(--accent);outline-offset:3px}
+.consent{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:14px;font-weight:400;color:var(--muted);letter-spacing:0}
+.consent input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--accent)}
+.form-actions{grid-column:1/-1;display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:6px}
+.form-status{font-size:14px;color:var(--accent);margin:0}
+.info{display:flex;flex-direction:column;gap:30px}
+.info h3{font:600 12px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.info p{margin:0;color:var(--muted)}
+.info a{text-decoration:none}
+.info a:hover{color:var(--accent)}
+.hours{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 24px;color:var(--muted)}
+.hours dt{color:var(--ink);font-weight:500}
+.hours dd{margin:0}
+.map{aspect-ratio:16/10;border-radius:var(--radius)}
+@media (max-width:900px){.contact-grid{grid-template-columns:1fr}}
+@media (max-width:560px){form{grid-template-columns:1fr}}
+
+/* Footer */
+.footer{background:var(--ink);color:#E9E3D7;padding:72px 0 36px;font-size:14.5px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+.footer .brand strong{font-size:28px;color:var(--surface)}
+.footer .brand small{color:#A9A294}
+.footer p{color:#B8B1A3;margin:18px 0 0;max-width:38ch}
+.footer h3{font:600 11.5px/1 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:#A9A294;margin-bottom:16px}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.footer a{text-decoration:none;color:#E9E3D7}
+.footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+.social{display:flex;gap:10px;margin-top:18px}
+.social a{width:40px;height:40px;border-radius:50%;border:1px solid #4A473F;display:grid;place-items:center}
+.social a:hover{border-color:#E9E3D7;text-decoration:none}
+.social svg{width:18px;height:18px}
+.footer-bottom{margin-top:56px;padding-top:24px;border-top:1px solid #3A3832;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;color:#8F897D;font-size:13px}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr}}
+
+/* Reveal on scroll */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="container">
+    <a class="brand" href="#top" aria-label="Giorgia Ricciato, home">
+      <strong>Giorgia Ricciato</strong>
+      <small data-i18n="brandTitle">Biologa Nutrizionista</small>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principale">
+      <ul>
+        <li><a href="#chi-sono" data-i18n="navAbout">Chi sono</a></li>
+        <li><a href="#approccio" data-i18n="navApproach">Approccio</a></li>
+        <li><a href="#servizi" data-i18n="navServices">Servizi</a></li>
+        <li><a href="#come-funziona" data-i18n="navHow">Come funziona</a></li>
+        <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
+        <li><a href="#contatti" data-i18n="navContact">Contatti</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="lang" id="langBtn" type="button" aria-label="Switch to English">EN</button>
+      <a class="btn btn-primary header-cta" href="#contatti" data-i18n="ctaShort">Prenota</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <p class="hero-name reveal"><b>Dott.ssa Giorgia Ricciato</b> &nbsp;·&nbsp; <span data-i18n="heroRole">Biologa Nutrizionista a Roma</span></p>
+        <h1 id="hero-title" class="reveal" data-i18n="heroTitle">Nutrizione su misura, <em>senza rinunce</em>.</h1>
+        <p class="hero-sub reveal" data-i18n="heroSub">Ti aiuto a costruire un rapporto sereno con il cibo e abitudini che durano nel tempo, partendo da chi sei, da come vivi e da ciò che ami mangiare.</p>
+        <div class="hero-ctas reveal">
+          <a class="btn btn-primary" href="#contatti" data-i18n="ctaBook">Prenota una consulenza</a>
+          <a class="btn btn-ghost" href="#approccio" data-i18n="ctaMethod">Scopri il metodo</a>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <svg class="branch" viewBox="0 0 160 70" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 60 C 44 52, 86 38, 154 12"/>
+          <g fill="currentColor" fill-opacity=".12">
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(30 53) rotate(-48)"/>
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(44 49) rotate(28)"/>
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(70 41) rotate(-55)"/>
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(84 37) rotate(18)"/>
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(110 27) rotate(-62)"/>
+            <path d="M0 0 C7 -7 18 -7 26 0 C18 7 7 7 0 0Z" transform="translate(122 22) rotate(8)"/>
+          </g>
+          <circle cx="97" cy="40" r="4.5" fill="currentColor" fill-opacity=".85" stroke="none"/>
+        </svg>
+        <div class="ph" role="img" aria-label="Ritratto di Giorgia Ricciato in luce naturale" data-i18n-aria="phHeroAria">
+          <span class="ph-label" data-i18n="phHero">Foto · Ritratto in luce naturale</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container strip reveal">
+    <ul>
+      <li data-i18n="strip1">In studio a Roma Prati</li>
+      <li data-i18n="strip2">Visite online in tutta Italia</li>
+      <li data-i18n="strip3">Iscritta all'Ordine dei Biologi</li>
+      <li data-i18n="strip4">Fattura sanitaria detraibile</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="chi-sono" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="ph ph-main" role="img" aria-label="Giorgia nel suo studio" data-i18n-aria="phAboutAria">
+        <span class="ph-label" data-i18n="phAbout">Foto · Giorgia in studio</span>
+      </div>
+      <div class="ph ph-small" role="img" aria-label="Ingredienti mediterranei di stagione" data-i18n-aria="phSeasonAria">
+        <span class="ph-label" data-i18n="phSeason">Foto · Stagionalità</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <span class="kicker reveal" data-i18n="aboutKicker">Chi sono</span>
+      <h2 id="about-title" class="reveal" data-i18n="aboutTitle">Ciao, sono <em>Giorgia</em>.</h2>
+      <p class="reveal" data-i18n="aboutP1">Sono una biologa nutrizionista e accompagno le persone verso un'alimentazione più consapevole, senza schemi rigidi né sensi di colpa. Credo che mangiare bene debba essere prima di tutto qualcosa di bello: un gesto quotidiano di cura, non una lista di divieti.</p>
+      <p class="reveal" data-i18n="aboutP2">Nel mio studio a Roma, e online ovunque tu sia, costruiamo insieme un percorso che rispetti i tuoi gusti, i tuoi ritmi e la tua storia. Unisco le evidenze scientifiche più aggiornate alla ricchezza della tradizione mediterranea, perché la scienza funziona meglio quando ha anche un buon sapore.</p>
+      <ul class="creds reveal">
+        <li><span>i.</span><span data-i18n="cred1">Laurea Magistrale in Scienze della Nutrizione Umana</span></li>
+        <li><span>ii.</span><span data-i18n="cred2">Master di II livello in Nutrizione Clinica e Dietetica</span></li>
+        <li><span>iii.</span><span data-i18n="cred3">Perfezionamento in Nutrizione Sportiva</span></li>
+        <li><span>iv.</span><span data-i18n="cred4">Formazione in alimentazione in gravidanza e allattamento</span></li>
+      </ul>
+      <p class="albo reveal"><span data-i18n="alboLabel">Iscritta all'Ordine dei Biologi del Lazio e dell'Abruzzo</span> · n. <span data-cfg="albo"></span></p>
+      <p class="signature reveal" aria-hidden="true">Giorgia</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPROACH ============ -->
+<section class="approach" id="approccio" aria-labelledby="approach-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker reveal" data-i18n="approachKicker">Il mio approccio</span>
+        <h2 id="approach-title" class="reveal" data-i18n="approachTitle">Quattro principi, <em>un solo obiettivo</em>: stare bene a lungo.</h2>
+      </div>
+      <p class="lead reveal" data-i18n="approachLead">Non esiste una dieta giusta per tutti. Esiste quella giusta per te: concreta, flessibile, e abbastanza piacevole da diventare semplicemente il tuo modo di mangiare.</p>
+    </div>
+    <div class="cards-4">
+      <article class="principle reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div>
+        <h3 data-i18n="p1Title">Su misura</h3>
+        <p data-i18n="p1Text">Nessun piano copiato e incollato. Ogni proposta nasce dalla tua storia, dai tuoi esami, dalla tua routine e dalle tue preferenze.</p>
+      </article>
+      <article class="principle reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M7.5 15h9"/></svg></div>
+        <h3 data-i18n="p2Title">Basato sulle evidenze</h3>
+        <p data-i18n="p2Text">Niente mode del momento: solo indicazioni supportate dalla ricerca scientifica, spiegate in modo semplice e chiaro.</p>
+      </article>
+      <article class="principle reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7.5 2.8C19.5 15.4 12 20 12 20z"/></svg></div>
+        <h3 data-i18n="p3Title">Senza divieti</h3>
+        <p data-i18n="p3Text">Nessun alimento è "proibito". Lavoriamo su equilibrio, flessibilità e piacere, perché ciò che è sostenibile è ciò che funziona.</p>
+      </article>
+      <article class="principle reveal">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 11 10 5 19 5c0 9-6 14-14 14z"/><path d="M5 19l8-8"/></svg></div>
+        <h3 data-i18n="p4Title">Radici mediterranee</h3>
+        <p data-i18n="p4Text">Stagionalità, semplicità e convivialità: la cucina mediterranea è il punto di partenza ideale per nutrirsi con gusto.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section id="servizi" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker reveal" data-i18n="servicesKicker">Servizi</span>
+        <h2 id="services-title" class="reveal" data-i18n="servicesTitle">Come posso <em>aiutarti</em></h2>
+      </div>
+      <p class="lead reveal" data-i18n="servicesLead">Ogni percorso si adatta a te. Se non sai da dove cominciare, scrivimi: ne parliamo insieme, senza impegno.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service reveal">
+        <div class="service-top"><h3 data-i18n="s1Title">Prima visita</h3><span class="pill">60–75 min</span></div>
+        <ul>
+          <li data-i18n="s1a">Anamnesi alimentare, clinica e stile di vita</li>
+          <li data-i18n="s1b">Analisi della composizione corporea (bioimpedenziometria)</li>
+          <li data-i18n="s1c">Misure antropometriche e definizione degli obiettivi</li>
+          <li data-i18n="s1d">Piano alimentare personalizzato, inviato entro 7 giorni</li>
+        </ul>
+        <div class="service-bottom"><span class="price"><small data-i18n="from">da</small>100 €</span><a class="link-arrow" href="#contatti"><span data-i18n="ctaShort">Prenota</span><span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="service reveal">
+        <div class="service-top"><h3 data-i18n="s2Title">Visite di controllo</h3><span class="pill">40 min</span></div>
+        <ul>
+          <li data-i18n="s2a">Nuove misurazioni e monitoraggio dei progressi</li>
+          <li data-i18n="s2b">Revisione e aggiornamento del piano</li>
+          <li data-i18n="s2c">Strategie pratiche per la vita di tutti i giorni</li>
+        </ul>
+        <div class="service-bottom"><span class="price"><small data-i18n="from">da</small>60 €</span><a class="link-arrow" href="#contatti"><span data-i18n="ctaShort">Prenota</span><span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="service reveal">
+        <div class="service-top"><h3 data-i18n="s3Title">Consulenza online</h3><span class="pill">60 min</span></div>
+        <ul>
+          <li data-i18n="s3a">In videochiamata, da casa tua, ovunque tu sia</li>
+          <li data-i18n="s3b">La stessa cura e attenzione della visita in studio</li>
+          <li data-i18n="s3c">Supporto via messaggio tra un incontro e l'altro</li>
+        </ul>
+        <div class="service-bottom"><span class="price"><small data-i18n="from">da</small>90 €</span><a class="link-arrow" href="#contatti"><span data-i18n="ctaShort">Prenota</span><span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="service featured reveal">
+        <div class="service-top"><h3 data-i18n="s4Title">Percorsi specifici</h3><span class="pill" data-i18n="s4Pill">Su misura</span></div>
+        <ul class="chips">
+          <li data-i18n="c1">Dimagrimento sostenibile</li>
+          <li data-i18n="c2">Nutrizione sportiva</li>
+          <li data-i18n="c3">PCOS ed equilibrio ormonale</li>
+          <li data-i18n="c4">Gravidanza e allattamento</li>
+          <li data-i18n="c5">Intolleranze alimentari</li>
+          <li data-i18n="c6">Alimentazione vegetale</li>
+        </ul>
+        <div class="service-bottom"><span class="price" style="font-size:24px" data-i18n="onRequest">Su richiesta</span><a class="link-arrow" href="#contatti"><span data-i18n="askInfo">Chiedi informazioni</span><span aria-hidden="true">→</span></a></div>
+      </article>
+    </div>
+    <p class="services-note reveal" data-i18n="servicesNote">Prezzi indicativi. Per ogni prestazione ricevi fattura sanitaria, detraibile nella dichiarazione dei redditi.</p>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="how" id="come-funziona" aria-labelledby="how-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker reveal" data-i18n="howKicker">Come funziona</span>
+        <h2 id="how-title" class="reveal" data-i18n="howTitle">Un percorso semplice, <em>passo dopo passo</em>.</h2>
+      </div>
+      <p class="lead reveal" data-i18n="howLead">Dal primo messaggio al momento in cui le nuove abitudini diventano naturali, saprai sempre cosa aspettarti.</p>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><h3 data-i18n="st1Title">Primo contatto</h3><p data-i18n="st1Text">Scrivimi o chiamami: una breve chiacchierata gratuita di 15 minuti per conoscerci e capire di cosa hai bisogno.</p></li>
+      <li class="reveal"><h3 data-i18n="st2Title">Prima visita</h3><p data-i18n="st2Text">Ci incontriamo in studio o online. Analizziamo abitudini, esami e composizione corporea, e definiamo insieme gli obiettivi.</p></li>
+      <li class="reveal"><h3 data-i18n="st3Title">Il tuo piano</h3><p data-i18n="st3Text">Ricevi un piano alimentare personalizzato, con idee pratiche, ricette e una lista della spesa pensata per la tua settimana.</p></li>
+      <li class="reveal"><h3 data-i18n="st4Title">Controlli</h3><p data-i18n="st4Text">Ci rivediamo ogni 3–5 settimane per misurare i progressi, aggiustare il piano e consolidare le nuove abitudini.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS (placeholder) ============ -->
+<section class="testimonials" aria-labelledby="t-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="kicker reveal" data-i18n="tKicker">Testimonianze</span>
+        <h2 id="t-title" class="reveal" data-i18n="tTitle">Le parole di chi ha scelto di <em>iniziare</em>.</h2>
+      </div>
+      <div class="reveal"><span class="sample" data-i18n="tSample">Esempi · da sostituire con recensioni reali</span></div>
+    </div>
+    <div class="t-grid">
+      <figure class="t-card reveal">
+        <div class="mark" aria-hidden="true">“</div>
+        <blockquote data-i18n="t1">Per la prima volta non mi sono sentita "a dieta". Giorgia mi ha insegnato a organizzarmi e oggi mangio meglio, con molta più serenità.</blockquote>
+        <figcaption>Martina <span data-i18n="t1Who">34 anni · Dimagrimento</span></figcaption>
+      </figure>
+      <figure class="t-card reveal">
+        <div class="mark" aria-hidden="true">“</div>
+        <blockquote data-i18n="t2">Preparavo la mia prima maratona e cercavo una guida seria. Piano chiarissimo, e sempre disponibile per ogni dubbio.</blockquote>
+        <figcaption>Luca <span data-i18n="t2Who">41 anni · Nutrizione sportiva</span></figcaption>
+      </figure>
+      <figure class="t-card reveal">
+        <div class="mark" aria-hidden="true">“</div>
+        <blockquote data-i18n="t3">Mi ha seguita durante la gravidanza con delicatezza e grande competenza. Mi sono sentita ascoltata in ogni momento.</blockquote>
+        <figcaption>Sara <span data-i18n="t3Who">31 anni · Gravidanza</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="container faq-grid">
+    <div class="faq-aside">
+      <span class="kicker reveal" data-i18n="faqKicker">Domande frequenti</span>
+      <h2 id="faq-title" class="reveal" data-i18n="faqTitle">Hai qualche <em>dubbio</em>?</h2>
+      <p class="reveal" data-i18n="faqAside">Se non trovi la risposta che cerchi, scrivimi: ti rispondo personalmente.</p>
+      <a class="link-arrow reveal" href="#contatti"><span data-i18n="faqCta">Fai una domanda</span><span aria-hidden="true">→</span></a>
+    </div>
+    <div class="faq-list reveal">
+      <details>
+        <summary data-i18n="q1">Serve la prescrizione del medico?</summary>
+        <div class="answer"><p data-i18n="a1">No, puoi prenotare direttamente. Se hai una patologia o segui una terapia, porta con te la diagnosi e gli esami recenti: lavorerò in sintonia con il tuo medico curante.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="q2">Fai anche visite online?</summary>
+        <div class="answer"><p data-i18n="a2">Sì. Le consulenze online si svolgono in videochiamata e sono efficaci quanto quelle in studio. Ti spiego io come rilevare in autonomia le misure che ci servono.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="q3">Quanto dura la prima visita?</summary>
+        <div class="answer"><p data-i18n="a3">Circa 60–75 minuti. È il momento in cui ci conosciamo davvero, quindi ci prendiamo tutto il tempo necessario.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="q4">La visita è detraibile?</summary>
+        <div class="answer"><p data-i18n="a4">Sì. Le prestazioni del biologo nutrizionista sono detraibili come spese sanitarie (19%) nella dichiarazione dei redditi. Ricevi sempre fattura sanitaria; ricorda solo di pagare con un metodo tracciabile.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="q5">Cosa devo portare alla prima visita?</summary>
+        <div class="answer"><p data-i18n="a5">Esami del sangue recenti (degli ultimi 6 mesi, se li hai), eventuali referti o diagnosi e, se ti va, un diario di ciò che mangi in qualche giornata tipo. E abbigliamento comodo.</p></div>
+      </details>
+      <details>
+        <summary data-i18n="q6">Dopo quanto vedrò dei risultati?</summary>
+        <div class="answer"><p data-i18n="a6">Dipende dai tuoi obiettivi e dal punto di partenza. Molte persone notano più energia e una digestione migliore già nelle prime settimane; l'obiettivo vero, però, è un cambiamento che duri.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contatti" aria-labelledby="contact-title">
+  <div class="container contact-grid">
+    <div>
+      <span class="kicker reveal" data-i18n="contactKicker">Contatti</span>
+      <h2 id="contact-title" class="reveal" data-i18n="contactTitle">Prenota la tua <em>consulenza</em>.</h2>
+      <p class="lead reveal" data-i18n="contactLead">Compila il modulo e ti ricontatterò entro 24 ore lavorative. Preferisci scrivere subito? Mi trovi anche su WhatsApp.</p>
+
+      <!-- NOTE: no server needed. On submit this opens the visitor's email app with the
+           request pre-filled. To receive submissions directly, swap the handler for a
+           service such as Formspree or Netlify Forms. -->
+      <form id="contactForm" class="reveal" novalidate>
+        <div class="field">
+          <label for="f-name" data-i18n="fName">Nome e cognome</label>
+          <input id="f-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-email" data-i18n="fEmail">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="f-phone" data-i18n="fPhone">Telefono (facoltativo)</label>
+          <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="f-reason" data-i18n="fReason">Motivo della visita</label>
+          <select id="f-reason" name="reason">
+            <option data-i18n="r1">Dimagrimento</option>
+            <option data-i18n="r2">Nutrizione sportiva</option>
+            <option data-i18n="r3">Equilibrio ormonale / PCOS</option>
+            <option data-i18n="r4">Gravidanza e allattamento</option>
+            <option data-i18n="r5">Educazione alimentare</option>
+            <option data-i18n="r6">Altro</option>
+          </select>
+        </div>
+        <fieldset>
+          <legend class="legend" data-i18n="fMode">Come preferisci incontrarci?</legend>
+          <div class="seg">
+            <label><input type="radio" name="mode" value="studio" checked><span data-i18n="mStudio">In studio</span></label>
+            <label><input type="radio" name="mode" value="online"><span data-i18n="mOnline">Online</span></label>
+          </div>
+        </fieldset>
+        <div class="field full">
+          <label for="f-msg" data-i18n="fMsg">Raccontami qualcosa di te (facoltativo)</label>
+          <textarea id="f-msg" name="message"></textarea>
+        </div>
+        <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="fConsent">Ho letto l'informativa privacy e acconsento al trattamento dei miei dati per essere ricontattato/a.</span></label>
+        <div class="form-actions">
+          <button class="btn btn-primary" type="submit" data-i18n="fSubmit">Invia richiesta</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+
+    <aside class="info reveal" aria-label="Informazioni di contatto">
+      <div>
+        <h3 data-i18n="iStudio">Lo studio</h3>
+        <p><span data-cfg="address"></span><br><a data-cfg-href="maps" target="_blank" rel="noopener" data-i18n="iMaps">Apri in Google Maps ↗</a></p>
+      </div>
+      <div>
+        <h3 data-i18n="iHours">Orari</h3>
+        <dl class="hours">
+          <dt data-i18n="h1d">Lun – Ven</dt><dd>9:00 – 19:30</dd>
+          <dt data-i18n="h2d">Sabato</dt><dd>9:00 – 13:00</dd>
+          <dt data-i18n="h3d">Domenica</dt><dd data-i18n="closed">Chiuso</dd>
+        </dl>
+        <p style="margin-top:8px;font-size:14px" data-i18n="byAppt">Solo su appuntamento.</p>
+      </div>
+      <div>
+        <h3 data-i18n="iContact">Scrivimi</h3>
+        <p><a data-cfg-href="tel" data-cfg="phone"></a><br><a data-cfg-href="mailto" data-cfg="email"></a></p>
+      </div>
+      <a class="btn btn-primary" data-cfg-href="whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.2L4 20z"/></svg>
+        <span data-i18n="iWhatsapp">Scrivimi su WhatsApp</span>
+      </a>
+      <div class="ph map" role="img" aria-label="Mappa dello studio" data-i18n-aria="phMapAria">
+        <span class="ph-label" data-i18n="phMap">Mappa · incorporare Google Maps</span>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#top"><strong>Giorgia Ricciato</strong><small data-i18n="brandTitle">Biologa Nutrizionista</small></a>
+        <p data-i18n="footerTag">Nutrizione su misura, senza rinunce. In studio a Roma e online.</p>
+        <div class="social">
+          <a data-cfg-href="instagram" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></a>
+          <a data-cfg-href="whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.2L4 20z"/></svg></a>
+          <a data-cfg-href="mailto" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4.5 7l7.5 6 7.5-6"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 data-i18n="fNav">Esplora</h3>
+        <ul>
+          <li><a href="#chi-sono" data-i18n="navAbout">Chi sono</a></li>
+          <li><a href="#servizi" data-i18n="navServices">Servizi</a></li>
+          <li><a href="#faq" data-i18n="navFaq">FAQ</a></li>
+          <li><a href="#contatti" data-i18n="navContact">Contatti</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-i18n="fInfo">Informazioni</h3>
+        <ul>
+          <li><span data-i18n="fAlbo">Ordine dei Biologi del Lazio e dell'Abruzzo</span> · n. <span data-cfg="albo"></span></li>
+          <li>P.IVA <span data-cfg="piva"></span></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="cookie.html">Cookie Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> Dott.ssa Giorgia Ricciato</span>
+      <span data-i18n="disclaimer">Le informazioni di questo sito non sostituiscono il parere del medico.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ================================================================
+   CONFIG — edit contact details here (all PLACEHOLDERS for now)
+   ================================================================ */
+const CONFIG = {
+  phone:     "+39 333 000 0000",
+  whatsapp:  "393330000000",               // digits only, with country code
+  email:     "ciao@giorgiaricciato.it",
+  instagram: "https://instagram.com/",     // full profile URL
+  address:   "Via Esempio 12, 00192 Roma (Prati)",
+  albo:      "AA_000000",
+  piva:      "00000000000",
+  siteUrl:   "https://www.giorgiaricciato.it"
+};
+
+/* ================================================================
+   ENGLISH COPY — keys match data-i18n attributes in the HTML.
+   Italian copy lives directly in the HTML.
+   ================================================================ */
+const EN = {
+  skip:"Skip to content",
+  brandTitle:"Registered Nutritionist",
+  navAbout:"About", navApproach:"Approach", navServices:"Services", navHow:"How it works", navFaq:"FAQ", navContact:"Contact",
+  ctaShort:"Book", ctaBook:"Book a consultation", ctaMethod:"Discover the method",
+  heroRole:"Nutritionist in Rome",
+  heroTitle:"Nutrition made for you, <em>without giving things up</em>.",
+  heroSub:"I help you build a calm relationship with food and habits that last, starting from who you are, how you live and what you love to eat.",
+  phHero:"Photo · Portrait in natural light", phHeroAria:"Portrait of Giorgia Ricciato in natural light",
+  strip1:"Studio in Rome, Prati", strip2:"Online consultations worldwide", strip3:"Registered with the Order of Biologists", strip4:"Tax-deductible medical receipt",
+  phAbout:"Photo · Giorgia in her studio", phAboutAria:"Giorgia in her studio",
+  phSeason:"Photo · Seasonal produce", phSeasonAria:"Seasonal Mediterranean ingredients",
+  aboutKicker:"About me",
+  aboutTitle:"Hi, I'm <em>Giorgia</em>.",
+  aboutP1:"I'm a nutritionist and biologist, and I help people move towards a more mindful way of eating, without rigid rules or guilt. I believe eating well should, above all, feel good: a small daily act of care, not a list of things you can't have.",
+  aboutP2:"In my studio in Rome, or online wherever you are, we build a plan together that respects your tastes, your rhythms and your story. I combine up-to-date scientific evidence with the richness of the Mediterranean tradition, because science works best when it also tastes good.",
+  cred1:"MSc in Human Nutrition Sciences", cred2:"Postgraduate Master in Clinical Nutrition and Dietetics", cred3:"Specialisation in Sports Nutrition", cred4:"Training in nutrition for pregnancy and breastfeeding",
+  alboLabel:"Registered with the Order of Biologists of Lazio and Abruzzo",
+  approachKicker:"My approach",
+  approachTitle:"Four principles, <em>one goal</em>: feeling well for the long run.",
+  approachLead:"There's no single right diet for everyone. There's the right one for you: practical, flexible and enjoyable enough to simply become the way you eat.",
+  p1Title:"Made for you", p1Text:"No copy-and-paste plans. Everything starts from your history, your tests, your routine and your preferences.",
+  p2Title:"Evidence-based", p2Text:"No passing fads: only advice backed by scientific research, explained simply and clearly.",
+  p3Title:"Nothing forbidden", p3Text:"No food is \"off limits\". We work on balance, flexibility and pleasure, because what's sustainable is what works.",
+  p4Title:"Mediterranean roots", p4Text:"Seasonality, simplicity and sharing a table: Mediterranean cooking is the ideal starting point for eating well and with pleasure.",
+  servicesKicker:"Services", servicesTitle:"How I can <em>help</em>",
+  servicesLead:"Every path adapts to you. If you're not sure where to start, write to me and we'll figure it out together, with no commitment.",
+  s1Title:"First consultation", s1a:"Dietary, medical and lifestyle history", s1b:"Body composition analysis (bioimpedance)", s1c:"Body measurements and goal setting", s1d:"Personalised meal plan, sent within 7 days",
+  s2Title:"Follow-up visits", s2a:"New measurements and progress tracking", s2b:"Review and update of your plan", s2c:"Practical strategies for everyday life",
+  s3Title:"Online consultation", s3a:"By video call, from home, wherever you are", s3b:"The same care and attention as in the studio", s3c:"Message support between sessions",
+  s4Title:"Specialised programmes", s4Pill:"Tailored",
+  c1:"Sustainable weight loss", c2:"Sports nutrition", c3:"PCOS & hormonal balance", c4:"Pregnancy & breastfeeding", c5:"Food intolerances", c6:"Plant-based eating",
+  from:"from", onRequest:"On request", askInfo:"Ask for details",
+  servicesNote:"Indicative prices. Every visit comes with a medical receipt (fattura sanitaria), deductible on your Italian tax return.",
+  howKicker:"How it works", howTitle:"A simple path, <em>one step at a time</em>.",
+  howLead:"From your first message to the moment new habits feel natural, you'll always know what to expect.",
+  st1Title:"First contact", st1Text:"Write or call me: a free 15-minute chat to get to know each other and understand what you need.",
+  st2Title:"First visit", st2Text:"We meet in the studio or online. We look at your habits, tests and body composition, and set goals together.",
+  st3Title:"Your plan", st3Text:"You receive a personalised meal plan with practical ideas, recipes and a shopping list designed around your week.",
+  st4Title:"Follow-ups", st4Text:"We meet every 3–5 weeks to track progress, fine-tune the plan and make the new habits stick.",
+  tKicker:"Testimonials", tTitle:"In the words of those who <em>started</em>.",
+  tSample:"Samples · replace with real reviews",
+  t1:"For the first time I didn't feel like I was \"on a diet\". Giorgia taught me how to plan, and now I eat better and feel much calmer about food.", t1Who:"34 · Weight loss",
+  t2:"I was training for my first marathon and wanted serious guidance. A very clear plan, and always available for any question.", t2Who:"41 · Sports nutrition",
+  t3:"She supported me through my pregnancy with gentleness and real expertise. I felt listened to every step of the way.", t3Who:"31 · Pregnancy",
+  faqKicker:"FAQ", faqTitle:"Any <em>questions</em>?",
+  faqAside:"If you can't find the answer you're looking for, write to me. I'll reply personally.", faqCta:"Ask a question",
+  q1:"Do I need a doctor's referral?", a1:"No, you can book directly. If you have a medical condition or take medication, bring your diagnosis and recent tests: I'll work alongside your doctor.",
+  q2:"Do you offer online consultations?", a2:"Yes. Online consultations take place by video call and work just as well as in-person visits. I'll show you how to take the measurements we need yourself.",
+  q3:"How long is the first visit?", a3:"About 60–75 minutes. It's when we really get to know each other, so we take all the time we need.",
+  q4:"Is the visit tax-deductible?", a4:"Yes. In Italy, nutritionist consultations are deductible as medical expenses (19%) on your tax return. You always receive a medical receipt; just remember to pay by card or bank transfer.",
+  q5:"What should I bring to the first visit?", a5:"Recent blood tests (from the last 6 months, if you have them), any medical reports or diagnoses and, if you like, a food diary from a few typical days. And comfortable clothes.",
+  q6:"How soon will I see results?", a6:"It depends on your goals and starting point. Many people notice more energy and better digestion within the first few weeks, but the real goal is a change that lasts.",
+  contactKicker:"Contact", contactTitle:"Book your <em>consultation</em>.",
+  contactLead:"Fill in the form and I'll get back to you within 24 working hours. Prefer to write right away? You can also find me on WhatsApp.",
+  fName:"Full name", fEmail:"Email", fPhone:"Phone (optional)", fReason:"Reason for your visit",
+  r1:"Weight loss", r2:"Sports nutrition", r3:"Hormonal balance / PCOS", r4:"Pregnancy & breastfeeding", r5:"Healthy eating education", r6:"Other",
+  fMode:"How would you like to meet?", mStudio:"In the studio", mOnline:"Online",
+  fMsg:"Tell me a little about yourself (optional)",
+  fConsent:"I have read the privacy notice and consent to my data being used to contact me.",
+  fSubmit:"Send request",
+  iStudio:"The studio", iMaps:"Open in Google Maps ↗", iHours:"Opening hours",
+  h1d:"Mon – Fri", h2d:"Saturday", h3d:"Sunday", closed:"Closed", byAppt:"By appointment only.",
+  iContact:"Get in touch", iWhatsapp:"Message me on WhatsApp",
+  phMap:"Map · embed Google Maps", phMapAria:"Map of the studio",
+  fNav:"Explore", fInfo:"Information", fAlbo:"Order of Biologists of Lazio and Abruzzo",
+  footerTag:"Nutrition made for you, without giving things up. In Rome and online.",
+  disclaimer:"The information on this site does not replace medical advice.",
+  _title:"Giorgia Ricciato · Nutritionist in Rome",
+  _formOk:"Thank you! Your email app will open so you can send the request.",
+  _formErr:"Please fill in your name, a valid email and accept the privacy notice.",
+  _mailSubject:"Consultation request"
+};
+const IT_MSG = {
+  _title: document.title,
+  _formOk:"Grazie! Si aprirà la tua app di posta per inviare la richiesta.",
+  _formErr:"Inserisci nome, un'email valida e accetta l'informativa privacy.",
+  _mailSubject:"Richiesta consulenza"
+};
+
+/* ---------------- Config ---------------- */
+function applyConfig(){
+  const hrefs = {
+    tel: "tel:" + CONFIG.phone.replace(/\s+/g,""),
+    mailto: "mailto:" + CONFIG.email,
+    whatsapp: "https://wa.me/" + CONFIG.whatsapp,
+    instagram: CONFIG.instagram,
+    maps: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.address)
+  };
+  document.querySelectorAll("[data-cfg]").forEach(el => { el.textContent = CONFIG[el.dataset.cfg] || ""; });
+  document.querySelectorAll("[data-cfg-href]").forEach(el => { el.href = hrefs[el.dataset.cfgHref] || "#"; });
+}
+
+/* ---------------- Language ---------------- */
+let lang = "it";
+const i18nEls = document.querySelectorAll("[data-i18n]");
+i18nEls.forEach(el => { el.dataset.it = el.innerHTML; });
+const ariaEls = document.querySelectorAll("[data-i18n-aria]");
+ariaEls.forEach(el => { el.dataset.itAria = el.getAttribute("aria-label"); });
+const langBtn = document.getElementById("langBtn");
+
+function msg(key){ return (lang === "en" ? EN : IT_MSG)[key]; }
+
+function setLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  i18nEls.forEach(el => {
+    const k = el.dataset.i18n;
+    el.innerHTML = (l === "en" && EN[k] !== undefined) ? EN[k] : el.dataset.it;
+  });
+  ariaEls.forEach(el => {
+    const k = el.dataset.i18nAria;
+    el.setAttribute("aria-label", (l === "en" && EN[k]) ? EN[k] : el.dataset.itAria);
+  });
+  document.title = msg("_title");
+  langBtn.textContent = l === "en" ? "IT" : "EN";
+  langBtn.setAttribute("aria-label", l === "en" ? "Passa all'italiano" : "Switch to English");
+  applyConfig();
+  try { localStorage.setItem("gr-lang", l); } catch(e) {}
+}
+langBtn.addEventListener("click", () => setLang(lang === "it" ? "en" : "it"));
+
+/* ---------------- Header & mobile menu ---------------- */
+const header = document.getElementById("header");
+const nav = document.getElementById("nav");
+const menuBtn = document.getElementById("menuBtn");
+function onScroll(){
+  const y = window.scrollY;
+  header.classList.toggle("scrolled", y > 24);
+  header.classList.toggle("show-cta", y > window.innerHeight * 0.6);
+}
+window.addEventListener("scroll", onScroll, { passive: true });
+menuBtn.addEventListener("click", () => {
+  const open = nav.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", String(open));
+});
+nav.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  nav.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded", "false");
+}));
+
+/* ---------------- Reveal on scroll ---------------- */
+document.documentElement.classList.add("js");
+if ("IntersectionObserver" in window) {
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+  }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+  document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+} else {
+  document.querySelectorAll(".reveal").forEach(el => el.classList.add("in"));
+}
+
+/* ---------------- Contact form (opens email app) ---------------- */
+const form = document.getElementById("contactForm");
+const statusEl = document.getElementById("formStatus");
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  if (!form.checkValidity()) {
+    statusEl.style.color = "#9A3B2B";
+    statusEl.textContent = msg("_formErr");
+    return;
+  }
+  const d = new FormData(form);
+  const reason = form.reason.options[form.reason.selectedIndex].text;
+  const body = [
+    "Nome / Name: " + d.get("name"),
+    "Email: " + d.get("email"),
+    "Telefono / Phone: " + (d.get("phone") || "-"),
+    "Motivo / Reason: " + reason,
+    "Modalità / Mode: " + d.get("mode"),
+    "",
+    d.get("message") || ""
+  ].join("\n");
+  statusEl.style.color = "";
+  statusEl.textContent = msg("_formOk");
+  window.location.href = "mailto:" + CONFIG.email +
+    "?subject=" + encodeURIComponent(msg("_mailSubject") + " – " + d.get("name")) +
+    "&body=" + encodeURIComponent(body);
+});
+
+/* ---------------- Structured data for Google ---------------- */
+const ld = document.createElement("script");
+ld.type = "application/ld+json";
+ld.textContent = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": ["MedicalBusiness", "LocalBusiness"],
+  "name": "Dott.ssa Giorgia Ricciato – Biologa Nutrizionista",
+  "url": CONFIG.siteUrl,
+  "telephone": CONFIG.phone,
+  "email": CONFIG.email,
+  "address": { "@type": "PostalAddress", "streetAddress": CONFIG.address, "addressLocality": "Roma", "addressCountry": "IT" },
+  "medicalSpecialty": "Nutrition",
+  "areaServed": "Roma",
+  "sameAs": [CONFIG.instagram]
+});
+document.head.appendChild(ld);
+
+/* ---------------- Init ---------------- */
+document.getElementById("year").textContent = new Date().getFullYear();
+let saved = null;
+try { saved = localStorage.getItem("gr-lang"); } catch(e) {}
+setLang(saved === "en" ? "en" : "it");
+onScroll();
+</script>
+</body>
+</html>
